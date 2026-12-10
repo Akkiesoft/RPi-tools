@@ -16,7 +16,7 @@ while True:
     rate = ""
     try:
       r = urllib2.urlopen(
-        'https://api.exchangeratesapi.io/latest?base='
+        'https://allratestoday.com/api/compat/exchangeratesapi/latest?base='
         + base
         + '&symbols='
         + exchanges
